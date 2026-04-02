@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+data/*.db
+data/*.db-shm
+data/*.db-wal
+dist/
+build/
+node_modules

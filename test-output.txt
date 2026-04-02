@@ -1,0 +1,5146 @@
+
+> outbox-pattern@1.0.0 test
+> jest
+
+PASS tests/unit/InMemoryRepository.test.js
+  InMemoryRepository
+    save
+      ΓêÜ should save event (10 ms)
+      ΓêÜ should index events by aggregate (1 ms)
+    saveMany
+      ΓêÜ should save multiple events
+    findById
+      ΓêÜ should retrieve event by ID (1 ms)
+      ΓêÜ should return null if not found (1 ms)
+    findPending
+      ΓêÜ should find pending events (1 ms)
+      ΓêÜ should respect limit (1 ms)
+    findFailed
+      ΓêÜ should find failed events
+    countPending
+      ΓêÜ should count pending events
+    countFailed
+      ΓêÜ should count failed events (1 ms)
+    update
+      ΓêÜ should update event (1 ms)
+      ΓêÜ should return null if not found
+    updateMany
+      ΓêÜ should update multiple events (1 ms)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: acb99bc1-7082-40ca-a140-0cba3cd8909b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: acb99bc1-7082-40ca-a140-0cba3cd8909b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 27bae18e-def2-4140-beca-63a7128f071c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: cee88ab4-f333-4742-9534-ebbe8d3287f3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ce7fca5c-5d44-4ecb-b5e0-9f9eec929569 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 27bae18e-def2-4140-beca-63a7128f071c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: cee88ab4-f333-4742-9534-ebbe8d3287f3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event published: ce7fca5c-5d44-4ecb-b5e0-9f9eec929569 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 3 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3d595ee1-5836-4031-938f-02cf78002ed5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ed3837fe-ae55-4752-a759-7be47072de5c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 86240270-7cff-4bad-94ba-0a330e1ea00c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5cfaea70-71d7-47a4-81a5-4ef0645797c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a3bbc1a2-d007-4e0e-b281-a0667c11d3bb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c5905509-555f-4471-afcc-f6aee113d66b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 117707fc-46eb-4a75-83f1-ff76f3c8b1c2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4ec36d80-d9c5-403d-9c77-8181130560c2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b4e79590-908c-457a-8397-4737d2e8416c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 92539fc4-32b7-4c20-a4c7-20590fba02d6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3d595ee1-5836-4031-938f-02cf78002ed5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: ed3837fe-ae55-4752-a759-7be47072de5c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e796f100-2104-4699-a49f-f205d3fd4c93 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 86240270-7cff-4bad-94ba-0a330e1ea00c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5cfaea70-71d7-47a4-81a5-4ef0645797c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 3)
+
+  console.warn
+    [OUTBOX] WARN: Polling already running {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxPolling.warn [as start] (src/core/OutboxPolling.js:34:19)
+      at Object.start (tests/unit/OutboxPolling.test.js:92:20)
+
+  console.log
+    [OUTBOX] INFO: Event published: a3bbc1a2-d007-4e0e-b281-a0667c11d3bb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 4)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 498566ac-025a-4293-ac1c-8f1a0e5f9d61 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: c5905509-555f-4471-afcc-f6aee113d66b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 5)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 117707fc-46eb-4a75-83f1-ff76f3c8b1c2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 6)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: be60b783-ce29-45db-ab8b-a87ec3dd75a9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4ec36d80-d9c5-403d-9c77-8181130560c2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 7)
+
+  console.log
+    [OUTBOX] INFO: Event published: b4e79590-908c-457a-8397-4737d2e8416c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 8)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c550fd56-8886-40e0-9c2b-4f57936c9d60 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 92539fc4-32b7-4c20-a4c7-20590fba02d6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 9)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 10 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 37c26a8b-99ac-4ed3-a063-6275ca82fcaa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bd0d8b1c-36d8-4edd-8e35-e2bd7e4a326c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c39d822e-f35e-486c-a02d-18f2ed7976e7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: 3 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: acd908c6-341d-459a-86e5-79a660f78250 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fcbf463c-0307-49a8-b8f2-b5efbde35b45 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 500ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: 3 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: custom-event-id {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: bd0d8b1c-36d8-4edd-8e35-e2bd7e4a326c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: 2 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 82c3a425-c693-43e0-80da-128f8361e8ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: acd908c6-341d-459a-86e5-79a660f78250 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.warn
+    [OUTBOX] WARN: Event 37c26a8b-99ac-4ed3-a063-6275ca82fcaa failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:114:9)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9d008046-185b-468e-8f96-2a08c917d215 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 68f22160-ef4a-4dbc-a619-8c1fae3aff64 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7ff6271a-8518-4b2e-9361-bbfe648ac370 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e99e7f0a-4787-448c-b2d5-243e055bf1ee {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 37c26a8b-99ac-4ed3-a063-6275ca82fcaa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9d008046-185b-468e-8f96-2a08c917d215 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: 2 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6295b753-d0cd-472b-85f3-e2e4da4b9f17 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7ff6271a-8518-4b2e-9361-bbfe648ac370 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.warn
+    [OUTBOX] WARN: Event 6295b753-d0cd-472b-85f3-e2e4da4b9f17 failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:141:11)
+
+  console.log
+    [OUTBOX] INFO: Event published: e99e7f0a-4787-448c-b2d5-243e055bf1ee {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: 3 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 3 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 6295b753-d0cd-472b-85f3-e2e4da4b9f17 failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:141:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 83324e6e-69c7-4191-bdb5-e2775d6c71cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 39d3216a-bb46-4220-8df9-c7bd3bf7a1d0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 39d3216a-bb46-4220-8df9-c7bd3bf7a1d0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 83324e6e-69c7-4191-bdb5-e2775d6c71cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 6295b753-d0cd-472b-85f3-e2e4da4b9f17 failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:141:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7d7c59f3-bcad-4cef-a39d-bedce88b7516 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d742c90a-55fa-4e32-a283-1d986dc2fbbb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9494bc67-e8af-4cb1-96fa-54b2999c06c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event d742c90a-55fa-4e32-a283-1d986dc2fbbb failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:161:11)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9494bc67-e8af-4cb1-96fa-54b2999c06c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b9590bce-0ddb-4a20-b463-ae9ba35e2c87 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: b9590bce-0ddb-4a20-b463-ae9ba35e2c87 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event d742c90a-55fa-4e32-a283-1d986dc2fbbb failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:161:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2cdb9d22-ddfb-4e98-b0a7-f87e85f28a71 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9a8f4902-90f3-411c-9a49-43b3c87e5f70 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 367f69e5-ba70-4583-9b3d-3f6dc541b56c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f5a95edb-9214-446b-a165-f55799917bb6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9a8f4902-90f3-411c-9a49-43b3c87e5f70 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1b540b2b-0011-423c-a2a3-78c3b69e4b14 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event d742c90a-55fa-4e32-a283-1d986dc2fbbb failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:161:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 55edb617-3158-429e-8cf4-310babb537ca {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2cdb9d22-ddfb-4e98-b0a7-f87e85f28a71 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event d742c90a-55fa-4e32-a283-1d986dc2fbbb reset for retry {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 367f69e5-ba70-4583-9b3d-3f6dc541b56c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0bc01876-8a4c-4b94-944e-5e8cf3fa6767 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6fd4b251-7a9e-471d-9daa-608aa391609d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: d742c90a-55fa-4e32-a283-1d986dc2fbbb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 747aa64d-a6ed-4d12-9333-f658cc470f17 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 20dd83ec-702e-423e-a596-5c2dd9741323 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0bc01876-8a4c-4b94-944e-5e8cf3fa6767 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6fd4b251-7a9e-471d-9daa-608aa391609d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event published: 20dd83ec-702e-423e-a596-5c2dd9741323 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: 3 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 3 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: d7b93a99-0889-4a3a-a56e-e80319a95a82 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 00d67333-1333-49ce-ba75-a7b119b88ff1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9a363b69-a658-48e0-b8c8-6df2154e21f7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 747aa64d-a6ed-4d12-9333-f658cc470f17 failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:235:9)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5ce41df4-d40c-4543-a3a6-aed5c706c6b1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e5836480-ca90-4345-acb7-25b38ff8ab1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b3aa889e-109d-4a79-a8a0-f61f879616ad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 3 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 347bdb92-fdcc-41d2-b0a5-010395dc82aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e6be9ed1-da2f-4180-a30a-3a936e6aa9ec {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 80fbc022-7501-40f1-a260-1bb381b17d7c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a33f16c8-813b-4d95-9f75-32cc2951acfd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event e6be9ed1-da2f-4180-a30a-3a936e6aa9ec failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:257:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 536add8d-32d9-48eb-a7a3-ba2bdc47d91a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: 3 events recorded {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 821fb83f-89c0-4c40-81d5-627c599fbf64 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 13b1a1ba-eb20-47df-b7c2-c454c9039cb5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ffd3fd9f-6680-4fe3-9a1c-6cfe1b1e0ade {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event e6be9ed1-da2f-4180-a30a-3a936e6aa9ec failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:257:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2f4c2c92-92f4-44af-af39-00e1c881735c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ef1237cb-32e0-4348-b690-2b905679dab8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b00a74d6-bfeb-4467-a3c3-568e47fc8bd9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event e6be9ed1-da2f-4180-a30a-3a936e6aa9ec failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:257:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 362a366b-4456-4ea2-85b8-2c3087befc2e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 675e6b4f-99c2-4f05-9462-5fe61ae4b9ea {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7dcdba83-5a37-49a2-b0c5-15d83f5e1add {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d61cc42a-b153-4745-aad3-05a49cf72788 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 200ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3770746b-2dfb-4552-bf7e-ce23b15e5b1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0cab9d56-d659-4d47-abe9-0539f2e11eec {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: da67f774-c567-4df5-97d7-9624bb55d137 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3c9d7a52-356f-4050-9e18-2cda3d7bdd37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 612cd877-4cfa-4b5a-8791-29ef78276718 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8e8ec3c8-85f7-4b1d-95bf-f856db71770a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bf97cfab-28ed-4faa-94f4-136a4f2d22a9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ec3b20fa-6c0f-4a87-b45b-6aba67c452cf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6c1a348d-a8d5-4ad7-bd11-0407e54dfeed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: aa757473-1b76-4266-bd8b-ade9e3accfb4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4dd8d909-c688-46f1-a307-c98bcd731181 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: aec2a1ae-e92a-4a65-87c1-e4042206f59c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d82cac80-a955-4c7e-a470-8e2b20c1d6e4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3e61be40-2962-4751-91f5-31c163db21b3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 079bd655-4fab-46ac-a837-86b39d8f3457 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 24020804-1e55-4bbe-944a-358b682f3dea {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ae0a0da6-2b8c-4d7c-919c-9f3752fe2e44 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 725421ed-0285-45f0-9d9d-7dd9adac70b0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bd0b2fe5-9168-49fe-9193-f581bc2ccb75 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b6558101-4234-44c8-bed9-0b9b881cbfb2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2a1b191e-0f49-4cc5-a933-eb3dacc14aff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1f511321-7bab-47c7-90ba-bc738ad5ed61 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ab257b3b-102d-45d7-a9e7-1db875681a57 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 352eeab2-05d7-4325-9820-0c9ec1b5578c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1c6aec78-da05-4ade-b2c7-bcaf2d4e8664 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ba673fd7-0553-4e8b-89a4-1693e5f7c573 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b6fe0179-d19b-4ede-880a-d472bf2a4676 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: cf270971-6943-4a9d-b158-f9a86801518c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 352eeab2-05d7-4325-9820-0c9ec1b5578c failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:342:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f112cceb-8ea0-456a-84e1-555b0f81f3bd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a8dd0f48-6073-4d0c-aac7-e861d18db104 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a37778ca-2a18-4c5d-b51d-2040f29fdd73 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 352eeab2-05d7-4325-9820-0c9ec1b5578c failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:342:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 37ba7fc7-afaa-43c5-bf00-308d93f90c6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 03f566bd-e446-474b-a211-2766493f67ff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2da8a032-c742-439e-ab7b-581e91d1e18e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1f84f009-934d-4dcf-97c5-0b2af12f0f37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 352eeab2-05d7-4325-9820-0c9ec1b5578c failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:342:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 358873a9-0d7c-4ddd-a4ac-9efc86335e6c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f76a3d8a-cf20-4cd1-848f-591b80a84720 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: dc9afe36-1209-47b6-b916-23cd77b5c97d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b66a1d1e-6790-4abd-885a-a79cebc9e601 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a7dc5548-981c-43f1-b611-adc73b601f1e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4cdae68a-d3fa-44d6-b65c-7e998a33d172 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 03f7a306-1a4d-43f6-9228-710dd9d6770f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9be41f11-31f4-4b8a-816a-9cf5aa404603 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 62aeba8c-f366-4e4c-8825-df96e95274e8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 4cdae68a-d3fa-44d6-b65c-7e998a33d172 failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:370:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 65358c6d-55b6-4afd-9766-6221fbfecbdd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e1df22da-b1fc-41e8-82c9-05ed0b28a7cf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5a51af58-0301-4ee0-a62c-e246dd22beb7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6d880156-4dd9-4084-8100-29543d3b8b21 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0ca43438-b88c-4902-b4c5-375831fffda7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 30147ba4-e5cd-40ed-a501-9bd86de8c2c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 4cdae68a-d3fa-44d6-b65c-7e998a33d172 failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:370:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 198e245d-f99c-434e-8d98-a05f32f73301 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 761469ba-0627-4182-9631-1a03b46ab9fe {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b4a20954-29d9-40de-99a4-f226228e57b2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 65a608ee-7926-43b4-9fb1-1c1a5ad99ee8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5b3dc170-d805-4917-a823-73f8e09240d8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 472d71ee-f25b-4e77-8d75-6e8d2d6eec03 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 4cdae68a-d3fa-44d6-b65c-7e998a33d172 failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/unit/OutboxManager.test.js:370:11)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d42a5697-bca7-43f1-9ae2-09f9cefe19e1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7b2b6bbb-2442-4f6a-8826-ec24cc421579 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event 4cdae68a-d3fa-44d6-b65c-7e998a33d172 reset for retry {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 95e5edbf-2798-4956-92b2-c7c305efa7f1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bf4da68c-6ab6-4449-941a-afa0a1a561d1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1a82bddd-9e4d-4481-bee0-9e922dbc8cae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8bafc8ca-6773-4f12-bb50-7ae61c065dd5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 764c8c6c-f187-484e-b35a-941db3b33dae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3c27e88b-7f7b-4e1d-8ebf-5711d5bfe573 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7bed06e5-f42b-4c7c-bd3e-42b63c2017aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 54831ff3-05e6-47f2-bc30-b25ed2811c97 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5b5b06bc-7774-46c6-b7c2-e842629a6848 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ae3ebc0a-b0a1-47b4-bd1a-8821c1573088 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 41131e89-fb02-472f-a0c5-487f020b5370 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: ae3ebc0a-b0a1-47b4-bd1a-8821c1573088 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 335da0b6-2299-486a-b373-77e7ac91efd4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fc45ee69-ec34-4e37-a705-b124400b153d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: eeee4f97-1da7-4313-85fc-dd2b5ea64bbc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ee96d6ec-f936-42e9-8a8b-e911c8ff5170 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Archived 0 old events {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: de5050ed-8c9d-4178-bab3-35295ab3d024 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 15a46ede-7401-4ace-9ec4-c004541cb4c8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d8a20468-4e21-4a34-bbeb-378f0fbed667 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2ac1f51e-40ee-49fd-9caa-3281086b9fc1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c21efb94-08f3-4c4c-be49-acd05764bfbe {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8f881d34-fee5-4112-bf3f-f321c451ca37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: eacaf688-565d-4877-bc1d-e87a939ef954 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f9a0e973-5235-4c9e-9d1a-c3a3172121c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 87b458b8-dd6f-4721-915b-01165d097c5a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9b172bac-5410-4a23-8fd8-26b750c0f8c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6b965e92-598b-49ff-9e24-5af6364345ef {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f5a40dc6-175d-4a3b-8a3f-3c58a8a943f9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7096d70a-4142-48b4-9ad8-6f697dad84c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 08fcfa5d-85b9-40f3-9614-1e1f6e018d6b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: cb155b32-e6af-4ad7-93c3-6ceb4999d1ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bc69220a-2809-4ebd-a472-a2b1202666be {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: abcc2cf1-7d1d-42ef-9636-2bdd9a4f463b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 86a650a6-c9c6-4113-8d93-fe0c84c12083 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 35ea20b5-1821-444d-ad28-95ca3e3cc2b5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 14d84643-1864-4aaa-842d-3d9ee628ef20 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9a363b69-a658-48e0-b8c8-6df2154e21f7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: e5836480-ca90-4345-acb7-25b38ff8ab1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event published: b3aa889e-109d-4a79-a8a0-f61f879616ad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Event published: 347bdb92-fdcc-41d2-b0a5-010395dc82aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 3)
+
+  console.log
+    [OUTBOX] INFO: Event published: 80fbc022-7501-40f1-a260-1bb381b17d7c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 4)
+
+  console.log
+    [OUTBOX] INFO: Event published: a33f16c8-813b-4d95-9f75-32cc2951acfd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 5)
+
+  console.log
+    [OUTBOX] INFO: Event published: 536add8d-32d9-48eb-a7a3-ba2bdc47d91a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 6)
+
+  console.log
+    [OUTBOX] INFO: Event published: 821fb83f-89c0-4c40-81d5-627c599fbf64 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 7)
+
+  console.log
+    [OUTBOX] INFO: Event published: 13b1a1ba-eb20-47df-b7c2-c454c9039cb5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 8)
+
+  console.log
+    [OUTBOX] INFO: Event published: ffd3fd9f-6680-4fe3-9a1c-6cfe1b1e0ade {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 9)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2f4c2c92-92f4-44af-af39-00e1c881735c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 10)
+
+  console.log
+    [OUTBOX] INFO: Event published: ef1237cb-32e0-4348-b690-2b905679dab8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 11)
+
+  console.log
+    [OUTBOX] INFO: Event published: b00a74d6-bfeb-4467-a3c3-568e47fc8bd9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 12)
+
+  console.log
+    [OUTBOX] INFO: Event published: 362a366b-4456-4ea2-85b8-2c3087befc2e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 675e6b4f-99c2-4f05-9462-5fe61ae4b9ea {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 14)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7dcdba83-5a37-49a2-b0c5-15d83f5e1add {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 15)
+
+  console.log
+    [OUTBOX] INFO: Event published: d61cc42a-b153-4745-aad3-05a49cf72788 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 16)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3770746b-2dfb-4552-bf7e-ce23b15e5b1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 17)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0cab9d56-d659-4d47-abe9-0539f2e11eec {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 18)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3c9d7a52-356f-4050-9e18-2cda3d7bdd37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 19)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8e8ec3c8-85f7-4b1d-95bf-f856db71770a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 20)
+
+  console.log
+    [OUTBOX] INFO: Event published: bf97cfab-28ed-4faa-94f4-136a4f2d22a9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 21)
+
+  console.log
+    [OUTBOX] INFO: Event published: ec3b20fa-6c0f-4a87-b45b-6aba67c452cf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 22)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6c1a348d-a8d5-4ad7-bd11-0407e54dfeed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 23)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4dd8d909-c688-46f1-a307-c98bcd731181 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 24)
+
+  console.log
+    [OUTBOX] INFO: Event published: aec2a1ae-e92a-4a65-87c1-e4042206f59c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 25)
+
+  console.log
+    [OUTBOX] INFO: Event published: d82cac80-a955-4c7e-a470-8e2b20c1d6e4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 26)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3e61be40-2962-4751-91f5-31c163db21b3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 27)
+
+  console.log
+    [OUTBOX] INFO: Event published: 24020804-1e55-4bbe-944a-358b682f3dea {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 28)
+
+  console.log
+    [OUTBOX] INFO: Event published: 725421ed-0285-45f0-9d9d-7dd9adac70b0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 29)
+
+  console.log
+    [OUTBOX] INFO: Event published: b6558101-4234-44c8-bed9-0b9b881cbfb2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 30)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2a1b191e-0f49-4cc5-a933-eb3dacc14aff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 31)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1f511321-7bab-47c7-90ba-bc738ad5ed61 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 32)
+
+  console.log
+    [OUTBOX] INFO: Event published: ab257b3b-102d-45d7-a9e7-1db875681a57 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 33)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1c6aec78-da05-4ade-b2c7-bcaf2d4e8664 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 34)
+
+  console.log
+    [OUTBOX] INFO: Event published: ba673fd7-0553-4e8b-89a4-1693e5f7c573 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 35)
+
+  console.log
+    [OUTBOX] INFO: Event published: b6fe0179-d19b-4ede-880a-d472bf2a4676 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 36)
+
+  console.log
+    [OUTBOX] INFO: Event published: cf270971-6943-4a9d-b158-f9a86801518c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 37)
+
+  console.log
+    [OUTBOX] INFO: Event published: f112cceb-8ea0-456a-84e1-555b0f81f3bd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 38)
+
+  console.log
+    [OUTBOX] INFO: Event published: a8dd0f48-6073-4d0c-aac7-e861d18db104 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 39)
+
+  console.log
+    [OUTBOX] INFO: Event published: a37778ca-2a18-4c5d-b51d-2040f29fdd73 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 40)
+
+  console.log
+    [OUTBOX] INFO: Event published: 37ba7fc7-afaa-43c5-bf00-308d93f90c6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 41)
+
+  console.log
+    [OUTBOX] INFO: Event published: 03f566bd-e446-474b-a211-2766493f67ff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 42)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2da8a032-c742-439e-ab7b-581e91d1e18e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 43)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1f84f009-934d-4dcf-97c5-0b2af12f0f37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 44)
+
+  console.log
+    [OUTBOX] INFO: Event published: 358873a9-0d7c-4ddd-a4ac-9efc86335e6c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 45)
+
+  console.log
+    [OUTBOX] INFO: Event published: f76a3d8a-cf20-4cd1-848f-591b80a84720 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 46)
+
+  console.log
+    [OUTBOX] INFO: Event published: dc9afe36-1209-47b6-b916-23cd77b5c97d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 47)
+
+  console.log
+    [OUTBOX] INFO: Event published: b66a1d1e-6790-4abd-885a-a79cebc9e601 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 48)
+
+  console.log
+    [OUTBOX] INFO: Event published: a7dc5548-981c-43f1-b611-adc73b601f1e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 49)
+
+  console.log
+    [OUTBOX] INFO: Event published: 03f7a306-1a4d-43f6-9228-710dd9d6770f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 50)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9be41f11-31f4-4b8a-816a-9cf5aa404603 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 51)
+
+  console.log
+    [OUTBOX] INFO: Event published: 62aeba8c-f366-4e4c-8825-df96e95274e8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 52)
+
+FAIL tests/unit/OutboxManager.test.js
+  OutboxManager
+    Constructor
+      ΓêÜ should throw error if repository is missing (42 ms)
+      ΓêÜ should throw error if plugin is missing (2 ms)
+      ΓêÜ should initialize with default options (1 ms)
+      ΓêÜ should initialize with custom options (1 ms)
+    recordEvent
+      ΓêÜ should record a single event (67 ms)
+      ΓêÜ should generate unique IDs for events (4 ms)
+      ΓêÜ should allow custom event ID (1 ms)
+      ΓêÜ should set metadata defaults (2 ms)
+      ΓêÜ should serialize payload correctly (2 ms)
+    recordEvents
+      ΓêÜ should record multiple events (1 ms)
+      ΓêÜ should all events have pending status (1 ms)
+    publishPending
+  console.log
+    [OUTBOX] INFO: Event published: 65358c6d-55b6-4afd-9766-6221fbfecbdd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 53)
+
+  console.log
+    [OUTBOX] INFO: Event published: e1df22da-b1fc-41e8-82c9-05ed0b28a7cf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 54)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5a51af58-0301-4ee0-a62c-e246dd22beb7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 55)
+
+      ΓêÜ should publish pending events (4 ms)
+      ΓêÜ should update event status to published (4 ms)
+      ΓêÜ should handle batch size limit (4 ms)
+      ΓêÜ should handle plugin failures with retry (5 ms)
+      ├ù should mark event as failed after max retries (9 ms)
+      ΓêÜ should return empty result if no pending events
+    getEvent
+      ΓêÜ should retrieve event by ID (1 ms)
+      ΓêÜ should return null for non-existent event
+    getEventsByAggregate
+      ΓêÜ should retrieve all events for aggregate (2 ms)
+      ΓêÜ should return empty array for non-existent aggregate
+    getFailedEvents
+      ├ù should retrieve failed events (5 ms)
+    retryEvent
+      ΓêÜ should reset failed event to pending (8 ms)
+      ΓêÜ should throw error for non-existent event
+    getHealth
+      ΓêÜ should return health status (1 ms)
+    archivePublished
+      ├ù should archive old published events (3 ms)
+
+  ΓùÅ OutboxManager ΓÇ║ publishPending ΓÇ║ should mark event as failed after max retries
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "failed"
+    Received: "pending"
+
+      262 |
+      263 |       const failed = await outboxManager.getEvent(event.id);
+    > 264 |       expect(failed.status).toBe('failed');
+          |                             ^
+      265 |       expect(failed.retries).toBe(3);
+      266 |     });
+      267 |
+
+      at Object.toBe (tests/unit/OutboxManager.test.js:264:29)
+
+  ΓùÅ OutboxManager ΓÇ║ getFailedEvents ΓÇ║ should retrieve failed events
+
+    expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      348 |       const failed = await outboxManager.getFailedEvents();
+      349 |
+    > 350 |       expect(failed.length).toBeGreaterThan(0);
+          |                             ^
+      351 |       failed.forEach((event) => {
+      352 |         expect(event.status).toBe('failed');
+      353 |       });
+
+      at Object.toBeGreaterThan (tests/unit/OutboxManager.test.js:350:29)
+
+  ΓùÅ OutboxManager ΓÇ║ archivePublished ΓÇ║ should archive old published events
+
+    expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      424 |       const archived = await outboxManager.archivePublished(30);
+      425 |
+    > 426 |       expect(archived).toBeGreaterThan(0);
+          |                        ^
+      427 |
+      428 |       const updated = await outboxManager.getEvent(event.id);
+      429 |       expect(updated.status).toBe('archived');
+
+      at Object.toBeGreaterThan (tests/unit/OutboxManager.test.js:426:24)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6d880156-4dd9-4084-8100-29543d3b8b21 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 56)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0ca43438-b88c-4902-b4c5-375831fffda7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 57)
+
+  console.log
+    [OUTBOX] INFO: Event published: 30147ba4-e5cd-40ed-a501-9bd86de8c2c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 58)
+
+  console.log
+    [OUTBOX] INFO: Event published: 198e245d-f99c-434e-8d98-a05f32f73301 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 59)
+
+  console.log
+    [OUTBOX] INFO: Event published: 761469ba-0627-4182-9631-1a03b46ab9fe {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 60)
+
+  console.log
+    [OUTBOX] INFO: Event published: b4a20954-29d9-40de-99a4-f226228e57b2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 61)
+
+  console.log
+    [OUTBOX] INFO: Event published: 65a608ee-7926-43b4-9fb1-1c1a5ad99ee8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 62)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5b3dc170-d805-4917-a823-73f8e09240d8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 63)
+
+  console.log
+    [OUTBOX] INFO: Event published: 472d71ee-f25b-4e77-8d75-6e8d2d6eec03 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 64)
+
+  console.log
+    [OUTBOX] INFO: Event published: d42a5697-bca7-43f1-9ae2-09f9cefe19e1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 65)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7b2b6bbb-2442-4f6a-8826-ec24cc421579 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 66)
+
+  console.log
+    [OUTBOX] INFO: Event published: 95e5edbf-2798-4956-92b2-c7c305efa7f1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 67)
+
+  console.log
+    [OUTBOX] INFO: Event published: bf4da68c-6ab6-4449-941a-afa0a1a561d1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 68)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1a82bddd-9e4d-4481-bee0-9e922dbc8cae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 69)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8bafc8ca-6773-4f12-bb50-7ae61c065dd5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 70)
+
+  console.log
+    [OUTBOX] INFO: Event published: 764c8c6c-f187-484e-b35a-941db3b33dae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 71)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7bed06e5-f42b-4c7c-bd3e-42b63c2017aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 72)
+
+  console.log
+    [OUTBOX] INFO: Event published: 54831ff3-05e6-47f2-bc30-b25ed2811c97 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 73)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5b5b06bc-7774-46c6-b7c2-e842629a6848 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 74)
+
+  console.log
+    [OUTBOX] INFO: Event published: 41131e89-fb02-472f-a0c5-487f020b5370 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 75)
+
+  console.log
+    [OUTBOX] INFO: Event published: 335da0b6-2299-486a-b373-77e7ac91efd4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 76)
+
+  console.log
+    [OUTBOX] INFO: Event published: fc45ee69-ec34-4e37-a705-b124400b153d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 77)
+
+  console.log
+    [OUTBOX] INFO: Event published: eeee4f97-1da7-4313-85fc-dd2b5ea64bbc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 78)
+
+  console.log
+    [OUTBOX] INFO: Event published: ee96d6ec-f936-42e9-8a8b-e911c8ff5170 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 79)
+
+  console.log
+    [OUTBOX] INFO: Event published: de5050ed-8c9d-4178-bab3-35295ab3d024 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 80)
+
+  console.log
+    [OUTBOX] INFO: Event published: 15a46ede-7401-4ace-9ec4-c004541cb4c8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 81)
+
+  console.log
+    [OUTBOX] INFO: Event published: d8a20468-4e21-4a34-bbeb-378f0fbed667 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 82)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2ac1f51e-40ee-49fd-9caa-3281086b9fc1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 83)
+
+  console.log
+    [OUTBOX] INFO: Event published: c21efb94-08f3-4c4c-be49-acd05764bfbe {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 84)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8f881d34-fee5-4112-bf3f-f321c451ca37 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 85)
+
+  console.log
+    [OUTBOX] INFO: Event published: eacaf688-565d-4877-bc1d-e87a939ef954 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 86)
+
+  console.log
+    [OUTBOX] INFO: Event published: f9a0e973-5235-4c9e-9d1a-c3a3172121c3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 87)
+
+  console.log
+    [OUTBOX] INFO: Event published: 87b458b8-dd6f-4721-915b-01165d097c5a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 88)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9b172bac-5410-4a23-8fd8-26b750c0f8c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 89)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6b965e92-598b-49ff-9e24-5af6364345ef {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 90)
+
+  console.log
+    [OUTBOX] INFO: Event published: f5a40dc6-175d-4a3b-8a3f-3c58a8a943f9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 91)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7096d70a-4142-48b4-9ad8-6f697dad84c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 92)
+
+  console.log
+    [OUTBOX] INFO: Event published: 08fcfa5d-85b9-40f3-9614-1e1f6e018d6b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 93)
+
+  console.log
+    [OUTBOX] INFO: Event published: cb155b32-e6af-4ad7-93c3-6ceb4999d1ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 94)
+
+  console.log
+    [OUTBOX] INFO: Event published: bc69220a-2809-4ebd-a472-a2b1202666be {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 95)
+
+  console.log
+    [OUTBOX] INFO: Event published: abcc2cf1-7d1d-42ef-9636-2bdd9a4f463b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 96)
+
+  console.log
+    [OUTBOX] INFO: Event published: 86a650a6-c9c6-4113-8d93-fe0c84c12083 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 97)
+
+  console.log
+    [OUTBOX] INFO: Event published: 35ea20b5-1821-444d-ad28-95ca3e3cc2b5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 98)
+
+  console.log
+    [OUTBOX] INFO: Event published: 14d84643-1864-4aaa-842d-3d9ee628ef20 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 99)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 100 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+PASS tests/unit/OutboxPublisher.test.js
+  OutboxPublisher
+    Constructor
+      ΓêÜ should throw error if manager is missing (33 ms)
+      ΓêÜ should initialize with valid manager (1 ms)
+    publish
+      ΓêÜ should publish single event (59 ms)
+      ΓêÜ should include metadata with source and timestamp (1 ms)
+      ΓêÜ should allow custom metadata (1 ms)
+    publishMultiple
+      ΓêÜ should publish multiple events atomically (5 ms)
+      ΓêÜ should maintain order of events (2 ms)
+      ΓêÜ should all have same aggregateId (2 ms)
+    flush
+      ΓêÜ should publish all pending events (7 ms)
+      ΓêÜ should return result with published and failed counts (2 ms)
+    getHealth
+      ΓêÜ should return health status (2 ms)
+      ΓêÜ should show no pending events after flush (2 ms)
+    Integration Workflow
+      ΓêÜ should handle complete event lifecycle (2 ms)
+      ΓêÜ should handle multiple aggregates (5 ms)
+      ΓêÜ should handle burst of events (93 ms)
+
+  console.log
+    [OUTBOX] INFO: Event published: da67f774-c567-4df5-97d7-9624bb55d137 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 612cd877-4cfa-4b5a-8791-29ef78276718 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b29415fb-f475-414d-934f-d4f433f44270 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7f878362-27d2-47d4-948b-8289cc888605 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f0c6f718-4374-4f24-8a02-2fdee6088f10 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f7278cf9-459f-4704-91fc-567e1e9a849f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event f7278cf9-459f-4704-91fc-567e1e9a849f failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:263:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event f7278cf9-459f-4704-91fc-567e1e9a849f failed. Retry 2/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:263:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event f7278cf9-459f-4704-91fc-567e1e9a849f failed. Retry 3/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:263:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.error
+    [OUTBOX] ERROR: Event f7278cf9-459f-4704-91fc-567e1e9a849f failed permanently after 4 retries {}
+
+    [0m [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 25 |[39m     console[33m.[39merror([32m`${this.prefix} ERROR: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 26 |[39m   }
+     [90m 27 |[39m }
+     [90m 28 |[39m[0m
+
+      at OutboxLogger.error (src/utils/OutboxLogger.js:25:13)
+      at OutboxManager.error [as _handlePublishError] (src/core/OutboxManager.js:197:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:263:11)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 1 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0513f0fb-7a48-486f-9d36-531e20eed34c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0513f0fb-7a48-486f-9d36-531e20eed34c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 02de2fbc-0e80-4d93-9d24-9a00f393fabd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7894a786-c337-44a8-84af-653867c35be6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 94e903c0-c92e-43b9-ac8b-2eff1e5e6306 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6f5924ed-3ad0-4798-bb24-a7085ad5a4aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 25e48496-0ed0-45fe-a5d2-d3cc5446b5ab {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7d55d4ba-e765-4fc4-95b8-0a9e4aeb3437 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 13d92b8e-e34d-4cbe-86d3-92e9bbfd437d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 548fa91d-3721-4ddb-afa4-94a9759af3cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9c270efe-b54d-4cd1-a0bb-4f2369d21c0c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ac26980e-9a11-4f21-8841-832bcd842108 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: df309735-a4af-42e8-a730-e3395ec7defd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8b54b06a-ab71-4f17-a9f8-76ee3b039d6a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 473bc829-698b-410f-a537-8dbcc928f9e0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 57ae0ece-09db-4c3b-bcf9-210c8580b8e9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 92d617a6-6e91-483d-a4ce-16aa11d65cbb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4e32b0ca-07d4-4ace-ace0-568a84339e80 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9a879f22-5891-463d-ba9c-648b6ec21595 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b686084d-e647-4465-830f-705bdc81bad1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d55d7f9f-9a89-465f-a6ee-22ee10a6bb9d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d43d83b7-c2d6-451b-8fd9-fefb310ec85a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 650225c0-ec4f-41d0-b20f-607a5b5921c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 585294bb-67ee-427b-96e3-4607ec00b20d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b14f5429-b332-4c8d-ad10-c72cc9149dba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: aa0ed9bc-f8a9-4322-9b3d-635b9bfe9a72 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3f38c6ba-662c-4272-97e2-89fd6742088d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 71784277-dc90-4b16-8f57-6a8f3ae42c11 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6938a575-4a69-4303-b192-fa99d2c54399 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6b9f532c-b8db-4dc4-afda-09f06e63d94d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 76940d61-fd8f-45a1-9ae6-387d915d207f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 02cc78f4-5cd5-4270-b2e9-de4427ef4d2a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c0457e90-c4cd-41b1-808f-c2a2bc041dfb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 75c4e5f6-03fc-4466-a4b8-6aad6d8fd581 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b2c9589e-0ca6-4245-80a1-289f06d90f1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8b1813cc-527b-40d3-a533-cdfb429b8f5a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b6a7e820-6559-4cf2-9c91-d4cfe9fd6100 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c1263922-3d47-4a44-9e8a-6bb4da4ddf0b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7114e115-6eca-4452-8d13-cd1f4ce10fd6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 82ef4375-04ab-4473-8f58-08cc26a361c4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 116f395f-2c7c-436f-884d-856ffd549aba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 262e909b-63d7-45a6-9e74-7684dfe309a0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d5edfc2d-8b58-49da-883b-5869981c7e4c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 695ed1f4-c3e1-4650-b6af-553b91f64103 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7bbbf2fb-ec0b-4def-9dc6-9f4be8806503 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 801881a9-c73c-4431-8e01-fcc138ec8346 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5b4fb526-b272-41bf-a77d-e3c6a4aa8fc0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2acc6ab9-2d15-4637-bd1e-190ff7a310b7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4d32052f-499c-47bf-9b95-8d7840a85a31 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 010dc322-61f0-4b6f-a188-bda2838d3536 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0edf5e8f-469f-46e7-8a64-a243ba871411 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 318b8edb-65d9-446f-88dd-ba08057010f1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d0b12032-05c1-47ac-a1bf-04a087ac799f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d3784082-80b9-4725-a78f-6d850b1b6742 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5eb77cac-0329-4d1f-84ba-9431ab4785ad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b13ff551-583a-421a-96c8-0a3fe4c6b64c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 14be9526-cfc1-43a4-a430-2c00422d0903 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 06acddd3-c54f-44a7-8158-b6075d953a86 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d7305116-e96c-4bbb-8a46-77b8dd1e2f7e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 365413d5-9875-4b1e-b690-d1483f7b4306 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 08839c37-6f8e-4a81-b2da-6a2b80c231e7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 597b8e6e-d9ed-4478-8235-a39881f6fd27 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d5e30aa3-2cc2-4ee7-be1b-084f2bb91331 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6832b131-39c7-435b-a9e0-70256e5143c1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a4d3e23e-3586-4c70-8622-f0a3e45cfaa7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3cafd98e-d30a-456b-b394-1958c79353a7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9ac382c8-9ffe-4379-9fc7-f7ce5aa6391a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7c142c1c-57cb-4009-95c9-1f023dc1f7ac {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5e057c45-bdce-44ee-97a0-12a8968bfce2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ea8fd8e7-1563-4058-8ff5-e420c4c15bbf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: db8a6a40-3415-4f79-87cd-4f351712bc49 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2b2c6ab3-7c85-471e-b6a1-2cbbedd36934 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2e5c0654-6904-43d6-89e5-7e92d66301bb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 31fd9eb6-c42c-4237-aedf-e8ff8ff1566b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 990a4b7b-7778-4ddb-93d5-3ca143258ac7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1412f01c-6bcc-4e63-9411-282d09d1818f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 27bd0e23-0254-4c55-8882-3b5b738f935c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 07b5f35f-da61-453a-a97d-831beefbfc1c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d5012148-8d98-48f5-9639-4dec70982068 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 758adbdc-8211-4e95-bf12-5108c9a972f0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3344b6c2-50d1-46d6-9d4b-94287afb5599 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fc5e7038-df20-494f-b5ed-32826972fed3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2ed3e0bd-a59b-4c89-b16b-8de93f4a8f5c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c3e13135-102b-49e4-aeff-2c442fff49b2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 747664eb-eca9-4e76-8e65-af872ae50a62 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7df2aaca-0b60-46df-b27b-041403ea24cb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 64524e8b-546e-4d96-a215-5095665f1e2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9b19b1ee-da0f-4ace-8233-a52d27e5f5c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fab178e7-d95b-4311-95ef-fef653ad6fcf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4a2b0c18-0ebb-4fcf-b568-f5405e183423 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: dcd281e5-aa0f-4525-97bb-cd947c572928 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2fb3c262-943f-43c5-9d5d-0ce3a9532218 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 29b2f947-7082-4786-b036-621cd23a70be {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1518749b-cd49-4439-84ed-4c0389fc7571 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 94c4a2c7-aec5-4f22-bbf7-f0414618656f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4a1d3ee1-dc96-4480-8158-5e0575dbcc82 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c9611b23-4381-4b9b-b5c6-9bac6cf2d2a3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 44ceec23-237d-4f24-9f2c-be6948640ef4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 20ef3575-0dde-4a13-822f-d71c9791394d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 000d0d1e-770d-4cea-ae3e-50ed35bf1faf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6c16563c-45f2-43ea-a195-3848c9504881 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0b6ba6bb-79c0-47df-b70c-ea240e404a7c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d84c766c-ce56-4d71-a017-1bafa41fe91c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7894a786-c337-44a8-84af-653867c35be6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 94e903c0-c92e-43b9-ac8b-2eff1e5e6306 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6f5924ed-3ad0-4798-bb24-a7085ad5a4aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Event published: 25e48496-0ed0-45fe-a5d2-d3cc5446b5ab {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 3)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7d55d4ba-e765-4fc4-95b8-0a9e4aeb3437 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 4)
+
+  console.log
+    [OUTBOX] INFO: Event published: 13d92b8e-e34d-4cbe-86d3-92e9bbfd437d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 5)
+
+  console.log
+    [OUTBOX] INFO: Event published: 548fa91d-3721-4ddb-afa4-94a9759af3cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 6)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9c270efe-b54d-4cd1-a0bb-4f2369d21c0c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 7)
+
+  console.log
+    [OUTBOX] INFO: Event published: ac26980e-9a11-4f21-8841-832bcd842108 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 8)
+
+  console.log
+    [OUTBOX] INFO: Event published: df309735-a4af-42e8-a730-e3395ec7defd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 9)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8b54b06a-ab71-4f17-a9f8-76ee3b039d6a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 10)
+
+  console.log
+    [OUTBOX] INFO: Event published: 473bc829-698b-410f-a537-8dbcc928f9e0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 11)
+
+  console.log
+    [OUTBOX] INFO: Event published: 57ae0ece-09db-4c3b-bcf9-210c8580b8e9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 12)
+
+  console.log
+    [OUTBOX] INFO: Event published: 92d617a6-6e91-483d-a4ce-16aa11d65cbb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4e32b0ca-07d4-4ace-ace0-568a84339e80 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 14)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9a879f22-5891-463d-ba9c-648b6ec21595 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 15)
+
+  console.log
+    [OUTBOX] INFO: Event published: b686084d-e647-4465-830f-705bdc81bad1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 16)
+
+  console.log
+    [OUTBOX] INFO: Event published: d55d7f9f-9a89-465f-a6ee-22ee10a6bb9d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 17)
+
+  console.log
+    [OUTBOX] INFO: Event published: d43d83b7-c2d6-451b-8fd9-fefb310ec85a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 18)
+
+  console.log
+    [OUTBOX] INFO: Event published: 650225c0-ec4f-41d0-b20f-607a5b5921c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 19)
+
+  console.log
+    [OUTBOX] INFO: Event published: 585294bb-67ee-427b-96e3-4607ec00b20d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 20)
+
+  console.log
+    [OUTBOX] INFO: Event published: b14f5429-b332-4c8d-ad10-c72cc9149dba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 21)
+
+  console.log
+    [OUTBOX] INFO: Event published: aa0ed9bc-f8a9-4322-9b3d-635b9bfe9a72 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 22)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3f38c6ba-662c-4272-97e2-89fd6742088d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 23)
+
+  console.log
+    [OUTBOX] INFO: Event published: 71784277-dc90-4b16-8f57-6a8f3ae42c11 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 24)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6938a575-4a69-4303-b192-fa99d2c54399 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 25)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6b9f532c-b8db-4dc4-afda-09f06e63d94d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 26)
+
+  console.log
+    [OUTBOX] INFO: Event published: 76940d61-fd8f-45a1-9ae6-387d915d207f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 27)
+
+  console.log
+    [OUTBOX] INFO: Event published: 02cc78f4-5cd5-4270-b2e9-de4427ef4d2a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 28)
+
+  console.log
+    [OUTBOX] INFO: Event published: c0457e90-c4cd-41b1-808f-c2a2bc041dfb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 29)
+
+  console.log
+    [OUTBOX] INFO: Event published: 75c4e5f6-03fc-4466-a4b8-6aad6d8fd581 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 30)
+
+  console.log
+    [OUTBOX] INFO: Event published: b2c9589e-0ca6-4245-80a1-289f06d90f1f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 31)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8b1813cc-527b-40d3-a533-cdfb429b8f5a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 32)
+
+  console.log
+    [OUTBOX] INFO: Event published: b6a7e820-6559-4cf2-9c91-d4cfe9fd6100 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 33)
+
+  console.log
+    [OUTBOX] INFO: Event published: c1263922-3d47-4a44-9e8a-6bb4da4ddf0b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 34)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7114e115-6eca-4452-8d13-cd1f4ce10fd6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 35)
+
+  console.log
+    [OUTBOX] INFO: Event published: 82ef4375-04ab-4473-8f58-08cc26a361c4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 36)
+
+  console.log
+    [OUTBOX] INFO: Event published: 116f395f-2c7c-436f-884d-856ffd549aba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 37)
+
+  console.log
+    [OUTBOX] INFO: Event published: 262e909b-63d7-45a6-9e74-7684dfe309a0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 38)
+
+  console.log
+    [OUTBOX] INFO: Event published: d5edfc2d-8b58-49da-883b-5869981c7e4c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 39)
+
+  console.log
+    [OUTBOX] INFO: Event published: 695ed1f4-c3e1-4650-b6af-553b91f64103 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 40)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7bbbf2fb-ec0b-4def-9dc6-9f4be8806503 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 41)
+
+  console.log
+    [OUTBOX] INFO: Event published: 801881a9-c73c-4431-8e01-fcc138ec8346 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 42)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5b4fb526-b272-41bf-a77d-e3c6a4aa8fc0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 43)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2acc6ab9-2d15-4637-bd1e-190ff7a310b7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 44)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4d32052f-499c-47bf-9b95-8d7840a85a31 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 45)
+
+  console.log
+    [OUTBOX] INFO: Event published: 010dc322-61f0-4b6f-a188-bda2838d3536 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 46)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0edf5e8f-469f-46e7-8a64-a243ba871411 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 47)
+
+  console.log
+    [OUTBOX] INFO: Event published: 318b8edb-65d9-446f-88dd-ba08057010f1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 48)
+
+  console.log
+    [OUTBOX] INFO: Event published: d0b12032-05c1-47ac-a1bf-04a087ac799f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 49)
+
+  console.log
+    [OUTBOX] INFO: Event published: d3784082-80b9-4725-a78f-6d850b1b6742 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 50)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5eb77cac-0329-4d1f-84ba-9431ab4785ad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 51)
+
+  console.log
+    [OUTBOX] INFO: Event published: b13ff551-583a-421a-96c8-0a3fe4c6b64c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 52)
+
+  console.log
+    [OUTBOX] INFO: Event published: 14be9526-cfc1-43a4-a430-2c00422d0903 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 53)
+
+  console.log
+    [OUTBOX] INFO: Event published: 06acddd3-c54f-44a7-8158-b6075d953a86 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 54)
+
+  console.log
+    [OUTBOX] INFO: Event published: d7305116-e96c-4bbb-8a46-77b8dd1e2f7e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 55)
+
+  console.log
+    [OUTBOX] INFO: Event published: 365413d5-9875-4b1e-b690-d1483f7b4306 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 56)
+
+  console.log
+    [OUTBOX] INFO: Event published: 08839c37-6f8e-4a81-b2da-6a2b80c231e7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 57)
+
+  console.log
+    [OUTBOX] INFO: Event published: 597b8e6e-d9ed-4478-8235-a39881f6fd27 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 58)
+
+  console.log
+    [OUTBOX] INFO: Event published: d5e30aa3-2cc2-4ee7-be1b-084f2bb91331 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 59)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6832b131-39c7-435b-a9e0-70256e5143c1 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 60)
+
+  console.log
+    [OUTBOX] INFO: Event published: a4d3e23e-3586-4c70-8622-f0a3e45cfaa7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 61)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3cafd98e-d30a-456b-b394-1958c79353a7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 62)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9ac382c8-9ffe-4379-9fc7-f7ce5aa6391a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 63)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7c142c1c-57cb-4009-95c9-1f023dc1f7ac {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 64)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5e057c45-bdce-44ee-97a0-12a8968bfce2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 65)
+
+  console.log
+    [OUTBOX] INFO: Event published: ea8fd8e7-1563-4058-8ff5-e420c4c15bbf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 66)
+
+  console.log
+    [OUTBOX] INFO: Event published: db8a6a40-3415-4f79-87cd-4f351712bc49 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 67)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2b2c6ab3-7c85-471e-b6a1-2cbbedd36934 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 68)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2e5c0654-6904-43d6-89e5-7e92d66301bb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 69)
+
+  console.log
+    [OUTBOX] INFO: Event published: 31fd9eb6-c42c-4237-aedf-e8ff8ff1566b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 70)
+
+  console.log
+    [OUTBOX] INFO: Event published: 990a4b7b-7778-4ddb-93d5-3ca143258ac7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 71)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1412f01c-6bcc-4e63-9411-282d09d1818f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 72)
+
+  console.log
+    [OUTBOX] INFO: Event published: 27bd0e23-0254-4c55-8882-3b5b738f935c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 73)
+
+  console.log
+    [OUTBOX] INFO: Event published: 07b5f35f-da61-453a-a97d-831beefbfc1c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 74)
+
+  console.log
+    [OUTBOX] INFO: Event published: d5012148-8d98-48f5-9639-4dec70982068 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 75)
+
+  console.log
+    [OUTBOX] INFO: Event published: 758adbdc-8211-4e95-bf12-5108c9a972f0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 76)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3344b6c2-50d1-46d6-9d4b-94287afb5599 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 77)
+
+  console.log
+    [OUTBOX] INFO: Event published: fc5e7038-df20-494f-b5ed-32826972fed3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 78)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2ed3e0bd-a59b-4c89-b16b-8de93f4a8f5c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 79)
+
+  console.log
+    [OUTBOX] INFO: Event published: c3e13135-102b-49e4-aeff-2c442fff49b2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 80)
+
+  console.log
+    [OUTBOX] INFO: Event published: 747664eb-eca9-4e76-8e65-af872ae50a62 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 81)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7df2aaca-0b60-46df-b27b-041403ea24cb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 82)
+
+  console.log
+    [OUTBOX] INFO: Event published: 64524e8b-546e-4d96-a215-5095665f1e2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 83)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9b19b1ee-da0f-4ace-8233-a52d27e5f5c0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 84)
+
+  console.log
+    [OUTBOX] INFO: Event published: fab178e7-d95b-4311-95ef-fef653ad6fcf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 85)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4a2b0c18-0ebb-4fcf-b568-f5405e183423 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 86)
+
+  console.log
+    [OUTBOX] INFO: Event published: dcd281e5-aa0f-4525-97bb-cd947c572928 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 87)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2fb3c262-943f-43c5-9d5d-0ce3a9532218 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 88)
+
+  console.log
+    [OUTBOX] INFO: Event published: 29b2f947-7082-4786-b036-621cd23a70be {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 89)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1518749b-cd49-4439-84ed-4c0389fc7571 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 90)
+
+  console.log
+    [OUTBOX] INFO: Event published: 94c4a2c7-aec5-4f22-bbf7-f0414618656f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 91)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4a1d3ee1-dc96-4480-8158-5e0575dbcc82 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 92)
+
+  console.log
+    [OUTBOX] INFO: Event published: c9611b23-4381-4b9b-b5c6-9bac6cf2d2a3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 93)
+
+  console.log
+    [OUTBOX] INFO: Event published: 44ceec23-237d-4f24-9f2c-be6948640ef4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 94)
+
+  console.log
+    [OUTBOX] INFO: Event published: 20ef3575-0dde-4a13-822f-d71c9791394d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 95)
+
+  console.log
+    [OUTBOX] INFO: Event published: 000d0d1e-770d-4cea-ae3e-50ed35bf1faf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 96)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6c16563c-45f2-43ea-a195-3848c9504881 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 97)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0b6ba6bb-79c0-47df-b70c-ea240e404a7c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 98)
+
+  console.log
+    [OUTBOX] INFO: Event published: d84c766c-ce56-4d71-a017-1bafa41fe91c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 99)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 100 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: aba4c7f6-f0ca-4490-91e4-8853b9a6acbc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8283f682-d6cd-43fc-aacd-3507040f1010 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 1b3e9339-85d0-4f19-9aa2-a13a62204a7d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: da91d5d2-951d-403a-a822-bc6f9ee5bdd6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 94b8c4f7-e6c7-49f5-ae0a-a7c144d1da3d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 53902617-4b73-4314-96c1-a2f2797b3772 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: eb4a15bb-713c-42f5-99a7-dd1e23d064b0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 461460a4-93d6-4562-b5b0-831e84ba1eca {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c13f2d21-b66d-4bc9-b525-1679cca82c3c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: bbae7761-6357-4550-a0ad-a715a20b59dc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6d008ca4-9d45-4e1f-bd6e-51166b35aa68 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: be47669e-0236-4af5-8558-dbef2b9b07c5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 754c528c-0e82-48ab-b6e7-48b4467a9a07 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 25bad9fb-1dee-4be7-8f22-dfdd82d97665 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c6baa57b-a4d9-4e46-b0bb-8b2883d63b44 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ce83a730-364d-4cae-bde9-d410a5329922 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4cc44cbf-e096-459d-9d16-0e796da593ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4fa6ab8a-1462-4e8f-9e63-ffcea9d026bd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: dacc025d-71c4-44fe-8eb8-b8737486eae2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7e4175ab-eb89-473e-b8e4-31b9afad2864 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9ca84e54-a40f-4b86-94d0-c4a77012b5d5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0d3f08c4-d650-4323-85d1-e1b2050ccf64 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0a09a3b9-db5d-41a7-a01f-4c739bd190c9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9dcd17c6-fc80-4b29-a520-a60638355c0b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 66b3b789-ef28-460a-bcc2-12b83717d143 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 2a89b488-2628-46c3-b484-2111b698c3a5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 88afde25-392e-42b0-ba81-72d4ffa17b6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c9329426-37cb-4682-810d-42e393783a47 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4a62f545-62b8-4c59-a6d7-bcf6b290beb6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 57a8db45-3863-4fb5-ab6c-6ff10c6a252b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: cc0ef300-edb6-4b17-87c4-bf55a59e3f14 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 17910c6d-6b83-4522-8eac-9761fc5d9545 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 64ae02e9-f1b9-4cbe-90d1-79c3f0c34325 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f55ce669-1111-4c52-9731-6fcbe61d59ff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: de4b0449-220c-45a1-8065-e0b5ea9e4640 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b27a3a9d-956f-4920-a3fd-3a9a7bf6fdd8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 42af1909-b9cf-4013-b877-5c3c7c1a35ab {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 30a6d15e-1b27-43b3-96d4-bc2a36e6f229 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0a10ddb3-0cd1-4643-8c6e-c54d2c971378 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d37154ab-5c70-44d9-aabe-65907e40e575 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 088ee70c-f9c9-401c-8ba2-7e2cac7c05f5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 233fc877-e99e-4345-b7a7-84b7e8df0fb7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: caf40373-bc76-4d3c-bcab-7269717b737d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0f6aa748-a2a6-45a0-9de2-6812ac77c5af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4c0241d8-ad7e-425d-bf3d-6335de7a1ab9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 69099ec8-e257-4b39-8f40-3e1ee3d114cb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 470d28ef-b51b-45ce-a5f3-7eb62c1213b3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 09579934-edc6-40f1-bcef-32460019308b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6859fc74-a448-4f73-bda3-fa2758d08f84 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 21e2114a-a78c-454d-a5ff-545051997e25 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f6c2e7e3-90ca-4547-98d9-f818c7d58391 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6650f1c1-ad32-4290-9f79-f51909d637b8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3bfbdef9-adb3-49d1-a458-b5931e179051 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ab6f75f2-d9e6-41f3-94b1-30d6c6577881 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c27125dd-22b1-4681-aae9-609f30a8acae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0a4bd93e-fd87-4e37-be95-32ddeaea0f4e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7acc02e0-522b-41fe-a995-f2e10a940dad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 816d2c0f-f3a1-4c6f-9c14-5c20adecb0ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7645938e-76b1-4684-b7ed-adcd9106774f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 82eece47-b423-40fb-bc55-6dff06378588 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 676700a7-9487-4930-bb8b-bd5bdd760734 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3180e7f5-c7cf-480c-8179-02d10a90c17d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 65f7679f-a9c5-4e4e-9897-79c5666fe98b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b5029d15-113b-46eb-9b24-8e432fd127af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c5c797b8-74c1-4ef4-b8dc-7b9197898015 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 68ff035a-6cfa-4360-bdc6-1d3c631ed188 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: aa1489a2-583b-431c-9b33-cd799301ac9c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8d17ecab-45fa-4bc4-b4d3-427a9302966c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f3ebf78d-9cc2-447d-8b1d-fb07eb4d814d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: e0eb3981-2b74-47d4-9e2a-fbc3ed7bc14a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: d181794e-a59e-4fdd-bb58-cb2d163f840c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3f688717-bbe3-42a5-8343-c6ebb5d059bc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 88c37e13-8e29-4ab4-957f-94218cfb70c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 8d6eead2-db7d-430e-9432-5ec486da010e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: abb4f680-1b7c-4910-9538-36edcd62d1aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 630367f6-dbb2-4860-83f0-ad664837fb4b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 87b1d6c2-8658-436b-941d-a1ccda13834c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 08431ab9-09f0-4803-aee8-be6a738e95b4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 4ea54433-5352-4624-8a26-3c2ca7ffd2af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3e1078f3-b330-4efd-8a2d-62194da4edeb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a2326f0b-f4d9-48d6-81f6-9a0d2c5803cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b222211b-fd76-479e-af7e-37f89d02c015 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0e171e82-1fb8-45fc-b152-c356ed20c589 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9bf9aacd-c091-4933-b02d-cf8f623c6b2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f694207a-e3ae-4a1b-91a4-fc52d782896a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7badd3d6-48e6-4f7f-b7a4-9be028dada1d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a0807b47-8895-436e-ab52-8359157f60c8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 27c5fbc6-c931-443f-9abe-d4920a044d2b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: c192f460-27d6-4554-a33e-44add1368758 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f5f4c0e2-86ae-433b-8f5a-a76c529004c4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 9ad72e8b-5647-4424-b1b3-2790dc779773 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 539801ac-7a17-4766-b9b4-7304737c6cc4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 19b85790-59e0-4d06-beb6-4aeba89a601e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 59fffd76-e372-4694-ac03-175b76187494 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 3098eabb-8280-4afa-af5a-2abb2853bb7a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 22cdc1e4-b3d0-4ae9-ade5-75acba741d99 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 0eff88b0-b5ce-44ef-93e0-6a77cc5cad8f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: a0f9c3a6-2f98-4565-9dcd-ed88d4202aff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5a25d87b-1804-4532-8299-ad3950a6c4d2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 29348cec-bb13-4041-9432-d46bdf576b2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: aba4c7f6-f0ca-4490-91e4-8853b9a6acbc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8283f682-d6cd-43fc-aacd-3507040f1010 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Event published: 1b3e9339-85d0-4f19-9aa2-a13a62204a7d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 2)
+
+  console.log
+    [OUTBOX] INFO: Event published: da91d5d2-951d-403a-a822-bc6f9ee5bdd6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 3)
+
+  console.log
+    [OUTBOX] INFO: Event published: 94b8c4f7-e6c7-49f5-ae0a-a7c144d1da3d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 4)
+
+  console.log
+    [OUTBOX] INFO: Event published: 53902617-4b73-4314-96c1-a2f2797b3772 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 5)
+
+  console.log
+    [OUTBOX] INFO: Event published: eb4a15bb-713c-42f5-99a7-dd1e23d064b0 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 6)
+
+  console.log
+    [OUTBOX] INFO: Event published: 461460a4-93d6-4562-b5b0-831e84ba1eca {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 7)
+
+  console.log
+    [OUTBOX] INFO: Event published: c13f2d21-b66d-4bc9-b525-1679cca82c3c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 8)
+
+  console.log
+    [OUTBOX] INFO: Event published: bbae7761-6357-4550-a0ad-a715a20b59dc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 9)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6d008ca4-9d45-4e1f-bd6e-51166b35aa68 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 10)
+
+  console.log
+    [OUTBOX] INFO: Event published: be47669e-0236-4af5-8558-dbef2b9b07c5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 11)
+
+  console.log
+    [OUTBOX] INFO: Event published: 754c528c-0e82-48ab-b6e7-48b4467a9a07 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 12)
+
+  console.log
+    [OUTBOX] INFO: Event published: 25bad9fb-1dee-4be7-8f22-dfdd82d97665 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 13)
+
+  console.log
+    [OUTBOX] INFO: Event published: c6baa57b-a4d9-4e46-b0bb-8b2883d63b44 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 14)
+
+  console.log
+    [OUTBOX] INFO: Event published: ce83a730-364d-4cae-bde9-d410a5329922 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 15)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4cc44cbf-e096-459d-9d16-0e796da593ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 16)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4fa6ab8a-1462-4e8f-9e63-ffcea9d026bd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 17)
+
+  console.log
+    [OUTBOX] INFO: Event published: dacc025d-71c4-44fe-8eb8-b8737486eae2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 18)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7e4175ab-eb89-473e-b8e4-31b9afad2864 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 19)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9ca84e54-a40f-4b86-94d0-c4a77012b5d5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 20)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0d3f08c4-d650-4323-85d1-e1b2050ccf64 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 21)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0a09a3b9-db5d-41a7-a01f-4c739bd190c9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 22)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9dcd17c6-fc80-4b29-a520-a60638355c0b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 23)
+
+  console.log
+    [OUTBOX] INFO: Event published: 66b3b789-ef28-460a-bcc2-12b83717d143 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 24)
+
+  console.log
+    [OUTBOX] INFO: Event published: 2a89b488-2628-46c3-b484-2111b698c3a5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 25)
+
+  console.log
+    [OUTBOX] INFO: Event published: 88afde25-392e-42b0-ba81-72d4ffa17b6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 26)
+
+  console.log
+    [OUTBOX] INFO: Event published: c9329426-37cb-4682-810d-42e393783a47 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 27)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4a62f545-62b8-4c59-a6d7-bcf6b290beb6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 28)
+
+  console.log
+    [OUTBOX] INFO: Event published: 57a8db45-3863-4fb5-ab6c-6ff10c6a252b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 29)
+
+  console.log
+    [OUTBOX] INFO: Event published: cc0ef300-edb6-4b17-87c4-bf55a59e3f14 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 30)
+
+  console.log
+    [OUTBOX] INFO: Event published: 17910c6d-6b83-4522-8eac-9761fc5d9545 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 31)
+
+  console.log
+    [OUTBOX] INFO: Event published: 64ae02e9-f1b9-4cbe-90d1-79c3f0c34325 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 32)
+
+  console.log
+    [OUTBOX] INFO: Event published: f55ce669-1111-4c52-9731-6fcbe61d59ff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 33)
+
+  console.log
+    [OUTBOX] INFO: Event published: de4b0449-220c-45a1-8065-e0b5ea9e4640 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 34)
+
+  console.log
+    [OUTBOX] INFO: Event published: b27a3a9d-956f-4920-a3fd-3a9a7bf6fdd8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 35)
+
+  console.log
+    [OUTBOX] INFO: Event published: 42af1909-b9cf-4013-b877-5c3c7c1a35ab {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 36)
+
+  console.log
+    [OUTBOX] INFO: Event published: 30a6d15e-1b27-43b3-96d4-bc2a36e6f229 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 37)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0a10ddb3-0cd1-4643-8c6e-c54d2c971378 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 38)
+
+  console.log
+    [OUTBOX] INFO: Event published: d37154ab-5c70-44d9-aabe-65907e40e575 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 39)
+
+  console.log
+    [OUTBOX] INFO: Event published: 088ee70c-f9c9-401c-8ba2-7e2cac7c05f5 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 40)
+
+  console.log
+    [OUTBOX] INFO: Event published: 233fc877-e99e-4345-b7a7-84b7e8df0fb7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 41)
+
+  console.log
+    [OUTBOX] INFO: Event published: caf40373-bc76-4d3c-bcab-7269717b737d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 42)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0f6aa748-a2a6-45a0-9de2-6812ac77c5af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 43)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4c0241d8-ad7e-425d-bf3d-6335de7a1ab9 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 44)
+
+  console.log
+    [OUTBOX] INFO: Event published: 69099ec8-e257-4b39-8f40-3e1ee3d114cb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 45)
+
+  console.log
+    [OUTBOX] INFO: Event published: 470d28ef-b51b-45ce-a5f3-7eb62c1213b3 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 46)
+
+  console.log
+    [OUTBOX] INFO: Event published: 09579934-edc6-40f1-bcef-32460019308b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 47)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6859fc74-a448-4f73-bda3-fa2758d08f84 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 48)
+
+  console.log
+    [OUTBOX] INFO: Event published: 21e2114a-a78c-454d-a5ff-545051997e25 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 49)
+
+  console.log
+    [OUTBOX] INFO: Event published: f6c2e7e3-90ca-4547-98d9-f818c7d58391 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 50)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6650f1c1-ad32-4290-9f79-f51909d637b8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 51)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3bfbdef9-adb3-49d1-a458-b5931e179051 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 52)
+
+  console.log
+    [OUTBOX] INFO: Event published: ab6f75f2-d9e6-41f3-94b1-30d6c6577881 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 53)
+
+  console.log
+    [OUTBOX] INFO: Event published: c27125dd-22b1-4681-aae9-609f30a8acae {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 54)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0a4bd93e-fd87-4e37-be95-32ddeaea0f4e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 55)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7acc02e0-522b-41fe-a995-f2e10a940dad {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 56)
+
+  console.log
+    [OUTBOX] INFO: Event published: 816d2c0f-f3a1-4c6f-9c14-5c20adecb0ba {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 57)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7645938e-76b1-4684-b7ed-adcd9106774f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 58)
+
+  console.log
+    [OUTBOX] INFO: Event published: 82eece47-b423-40fb-bc55-6dff06378588 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 59)
+
+  console.log
+    [OUTBOX] INFO: Event published: 676700a7-9487-4930-bb8b-bd5bdd760734 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 60)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3180e7f5-c7cf-480c-8179-02d10a90c17d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 61)
+
+  console.log
+    [OUTBOX] INFO: Event published: 65f7679f-a9c5-4e4e-9897-79c5666fe98b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 62)
+
+  console.log
+    [OUTBOX] INFO: Event published: b5029d15-113b-46eb-9b24-8e432fd127af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 63)
+
+  console.log
+    [OUTBOX] INFO: Event published: c5c797b8-74c1-4ef4-b8dc-7b9197898015 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 64)
+
+  console.log
+    [OUTBOX] INFO: Event published: 68ff035a-6cfa-4360-bdc6-1d3c631ed188 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 65)
+
+  console.log
+    [OUTBOX] INFO: Event published: aa1489a2-583b-431c-9b33-cd799301ac9c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 66)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8d17ecab-45fa-4bc4-b4d3-427a9302966c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 67)
+
+  console.log
+    [OUTBOX] INFO: Event published: f3ebf78d-9cc2-447d-8b1d-fb07eb4d814d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 68)
+
+  console.log
+    [OUTBOX] INFO: Event published: e0eb3981-2b74-47d4-9e2a-fbc3ed7bc14a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 69)
+
+  console.log
+    [OUTBOX] INFO: Event published: d181794e-a59e-4fdd-bb58-cb2d163f840c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 70)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3f688717-bbe3-42a5-8343-c6ebb5d059bc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 71)
+
+  console.log
+    [OUTBOX] INFO: Event published: 88c37e13-8e29-4ab4-957f-94218cfb70c7 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 72)
+
+  console.log
+    [OUTBOX] INFO: Event published: 8d6eead2-db7d-430e-9432-5ec486da010e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 73)
+
+  console.log
+    [OUTBOX] INFO: Event published: abb4f680-1b7c-4910-9538-36edcd62d1aa {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 74)
+
+  console.log
+    [OUTBOX] INFO: Event published: 630367f6-dbb2-4860-83f0-ad664837fb4b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 75)
+
+  console.log
+    [OUTBOX] INFO: Event published: 87b1d6c2-8658-436b-941d-a1ccda13834c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 76)
+
+  console.log
+    [OUTBOX] INFO: Event published: 08431ab9-09f0-4803-aee8-be6a738e95b4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 77)
+
+  console.log
+    [OUTBOX] INFO: Event published: 4ea54433-5352-4624-8a26-3c2ca7ffd2af {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 78)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3e1078f3-b330-4efd-8a2d-62194da4edeb {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 79)
+
+  console.log
+    [OUTBOX] INFO: Event published: a2326f0b-f4d9-48d6-81f6-9a0d2c5803cd {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 80)
+
+  console.log
+    [OUTBOX] INFO: Event published: b222211b-fd76-479e-af7e-37f89d02c015 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 81)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0e171e82-1fb8-45fc-b152-c356ed20c589 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 82)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9bf9aacd-c091-4933-b02d-cf8f623c6b2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 83)
+
+  console.log
+    [OUTBOX] INFO: Event published: f694207a-e3ae-4a1b-91a4-fc52d782896a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 84)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7badd3d6-48e6-4f7f-b7a4-9be028dada1d {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 85)
+
+  console.log
+    [OUTBOX] INFO: Event published: a0807b47-8895-436e-ab52-8359157f60c8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 86)
+
+  console.log
+    [OUTBOX] INFO: Event published: 27c5fbc6-c931-443f-9abe-d4920a044d2b {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 87)
+
+  console.log
+    [OUTBOX] INFO: Event published: c192f460-27d6-4554-a33e-44add1368758 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 88)
+
+  console.log
+    [OUTBOX] INFO: Event published: f5f4c0e2-86ae-433b-8f5a-a76c529004c4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 89)
+
+  console.log
+    [OUTBOX] INFO: Event published: 9ad72e8b-5647-4424-b1b3-2790dc779773 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 90)
+
+  console.log
+    [OUTBOX] INFO: Event published: 539801ac-7a17-4766-b9b4-7304737c6cc4 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 91)
+
+  console.log
+    [OUTBOX] INFO: Event published: 19b85790-59e0-4d06-beb6-4aeba89a601e {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 92)
+
+  console.log
+    [OUTBOX] INFO: Event published: 59fffd76-e372-4694-ac03-175b76187494 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 93)
+
+  console.log
+    [OUTBOX] INFO: Event published: 3098eabb-8280-4afa-af5a-2abb2853bb7a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 94)
+
+  console.log
+    [OUTBOX] INFO: Event published: 22cdc1e4-b3d0-4ae9-ade5-75acba741d99 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 95)
+
+  console.log
+    [OUTBOX] INFO: Event published: 0eff88b0-b5ce-44ef-93e0-6a77cc5cad8f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 96)
+
+  console.log
+    [OUTBOX] INFO: Event published: a0f9c3a6-2f98-4565-9dcd-ed88d4202aff {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 97)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5a25d87b-1804-4532-8299-ad3950a6c4d2 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 98)
+
+  console.log
+    [OUTBOX] INFO: Event published: 29348cec-bb13-4041-9432-d46bdf576b2c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 99)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 100 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 6abb5b5a-9515-491d-8049-87742b673d6c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: eb0e954e-c10a-438a-8b32-8aa966b23b10 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Event 6abb5b5a-9515-491d-8049-87742b673d6c failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 0)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:339:9)
+
+  console.warn
+    [OUTBOX] WARN: Event eb0e954e-c10a-438a-8b32-8aa966b23b10 failed. Retry 1/3 {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxManager.warn [as _handlePublishError] (src/core/OutboxManager.js:187:19)
+      at OutboxManager._publishEvent (src/core/OutboxManager.js:170:14)
+          at async Promise.allSettled (index 1)
+      at OutboxManager.publishPending (src/core/OutboxManager.js:122:23)
+      at Object.<anonymous> (tests/integration/integration.test.js:339:9)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 0 successful, 2 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 6abb5b5a-9515-491d-8049-87742b673d6c {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: eb0e954e-c10a-438a-8b32-8aa966b23b10 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 24a4153f-5ce0-41ee-98d0-a367765aa1fc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 24a4153f-5ce0-41ee-98d0-a367765aa1fc {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: ee2777d8-fd6e-4baa-8c76-d8061d9b5b6a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: ee2777d8-fd6e-4baa-8c76-d8061d9b5b6a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+PASS tests/integration/integration.test.js
+  Integration Tests
+    Complete Event Lifecycle
+      ΓêÜ should handle record ΓåÆ publish ΓåÆ archive flow (82 ms)
+      ΓêÜ should handle multiple aggregates (5 ms)
+      ΓêÜ should handle event batching correctly (15 ms)
+    Failure and Recovery
+      ΓêÜ should retry failed publishes (9 ms)
+      ΓêÜ should mark event as failed after max retries (7 ms)
+      ΓêÜ should allow manual retry of failed events (9 ms)
+    Transactional Publishing
+      ΓêÜ should publish multiple events for same aggregate atomically (5 ms)
+      ΓêÜ should preserve event order within aggregate (1 ms)
+    Polling Service Integration
+      ΓêÜ should continuously publish events (520 ms)
+      ΓêÜ should handle graceful shutdown (6 ms)
+    Event Querying
+      ΓêÜ should query events by aggregate (5 ms)
+      ΓêÜ should find failed events (15 ms)
+      ΓêÜ should count pending and failed events (4 ms)
+    High Volume Scenarios
+      ΓêÜ should handle 100 events efficiently (64 ms)
+      ΓêÜ should handle mixed aggregates at scale (48 ms)
+    Stress Scenarios
+      ΓêÜ should recover from repeated failures (5 ms)
+    Error Handling Edge Cases
+      ΓêÜ should handle invalid event data gracefully (1 ms)
+      ΓêÜ should handle very large payloads (1 ms)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.warn
+    [OUTBOX] WARN: Polling not running {}
+
+    [0m [90m 19 |[39m
+     [90m 20 |[39m   warn(message[33m,[39m data [33m=[39m {}) {
+    [31m[1m>[22m[39m[90m 21 |[39m     console[33m.[39mwarn([32m`${this.prefix} WARN: ${message}`[39m[33m,[39m data)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 22 |[39m   }
+     [90m 23 |[39m
+     [90m 24 |[39m   error(message[33m,[39m data [33m=[39m {}) {[0m
+
+      at OutboxLogger.warn (src/utils/OutboxLogger.js:21:13)
+      at OutboxPolling.warn (src/core/OutboxPolling.js:57:19)
+      at Object.stop (tests/unit/OutboxPolling.test.js:134:20)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 2000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 200ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 300ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 223e7137-d826-4e5c-bbdc-8a3addd96202 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 223e7137-d826-4e5c-bbdc-8a3addd96202 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: b9ef7b55-139b-4b13-aef2-6f3a2404c66f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: b9ef7b55-139b-4b13-aef2-6f3a2404c66f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fb1a7f93-8ed4-433e-bff1-c29505727cbf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: f8e5cbb4-e8fc-4813-a73c-d8e5de88615a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: fa3fc0ef-fdca-4992-af78-3f4bb5a826f6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 5c4739e0-d84b-4bf1-a125-15d9400fea6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event recorded: 7022ebfb-a885-41bb-a6c9-0aeab99e02b8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 300ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: fb1a7f93-8ed4-433e-bff1-c29505727cbf {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: f8e5cbb4-e8fc-4813-a73c-d8e5de88615a {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: fa3fc0ef-fdca-4992-af78-3f4bb5a826f6 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Event published: 5c4739e0-d84b-4bf1-a125-15d9400fea6f {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 1)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 2 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Event published: 7022ebfb-a885-41bb-a6c9-0aeab99e02b8 {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+          at async Promise.allSettled (index 0)
+
+  console.log
+    [OUTBOX] INFO: Published batch: 1 successful, 0 failed {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 200ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Starting outbox polling with interval: 5000ms {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Stopping outbox polling... {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+  console.log
+    [OUTBOX] INFO: Outbox polling stopped {}
+
+      at OutboxLogger.log [as info] (src/utils/OutboxLogger.js:11:13)
+
+PASS tests/unit/OutboxPolling.test.js
+  OutboxPolling
+    Constructor
+      ΓêÜ should throw error if manager is missing (34 ms)
+      ΓêÜ should initialize with default options (1 ms)
+      ΓêÜ should initialize with custom options (1 ms)
+      ΓêÜ should start in not running state
+    start
+      ΓêÜ should start polling (62 ms)
+      ΓêÜ should prevent multiple starts (7 ms)
+      ΓêÜ should process events after polling starts (1021 ms)
+    stop
+      ΓêÜ should stop polling gracefully (2 ms)
+      ΓêÜ should warn if stopping when not running (3 ms)
+      ΓêÜ should clear polling interval (1 ms)
+    trigger
+      ΓêÜ should trigger manual poll (2 ms)
+      ΓêÜ should work without starting continuous polling (1 ms)
+    getStatus
+      ΓêÜ should return status when running (2 ms)
+      ΓêÜ should return status when not running
+    Polling Frequency
+      ΓêÜ should poll at specified interval (608 ms)
+    Integration with events
+      ΓêÜ should continuously publish events as they arrive (818 ms)
+      ΓêÜ should handle batch processing (1014 ms)
+    Error Handling
+      ΓêÜ should continue polling despite errors (607 ms)
+    Graceful Shutdown
+      ΓêÜ should allow graceful shutdown (3 ms)
+
+Test Suites: 1 failed, 4 passed, 5 total
+Tests:       3 failed, 88 passed, 91 total
+Snapshots:   0 total
+Time:        5.112 s, estimated 6 s
+Ran all test suites.
